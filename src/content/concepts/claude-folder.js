@@ -366,6 +366,10 @@ const claudeFolderConcept = {
 
 <p style="margin-bottom:1rem; line-height:1.75;"><code style="padding: 0.2rem 0.4rem; background: var(--surface-color); border-radius: 4px; font-family: monospace; color: var(--code-text);">CLAUDE.md</code> is a plain markdown file that Claude Code reads at the start of every session. Whatever you put in it gets injected into the model's context automatically - no prompting required. Think of it as a standing brief: every time you open a session in a project, Claude already knows your preferred code style, how the project is structured, which commands to run, and any rules you've set for how it should behave.</p>
 
+<div style="margin: 1.25rem 0; padding: 1rem 1.25rem; background: color-mix(in srgb, var(--accent-primary) 12%, transparent); border-left: 4px solid var(--accent-primary); border-radius: 8px;">
+  <p style="margin: 0; font-size: 1rem; line-height: 1.7; color: var(--text-primary); font-weight: 600;">For things you want Claude to remember across sessions, put them in your <code style="padding: 0.2rem 0.4rem; background: var(--surface-color); border-radius: 4px; font-family: monospace; color: var(--code-text);">CLAUDE.md</code> file so it doesn't have to rediscover things from scratch.</p>
+</div>
+
 <div style="height:1px; background: var(--border-color); margin: 1.25rem 0;"></div>
 
 <strong style="display:block; margin-bottom:0.5rem; font-size:0.95rem; color: var(--accent-primary);">Why is it needed?</strong>
