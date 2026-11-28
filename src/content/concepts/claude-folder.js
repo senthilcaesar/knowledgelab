@@ -1922,6 +1922,20 @@ Key files I'm currently editing:
 </div>
 `,
     },
+    {
+      label: "Typical setup",
+      content: `
+<strong style="display:block; margin-bottom:0.75rem; font-size:1rem;">Typical setup</strong>
+
+<ul style="margin: 0 0 0 1.5rem; color: var(--text-secondary); line-height: 1.8;">
+  <li><strong>CLAUDE.md</strong> - always-on project standards</li>
+  <li><strong>Skills</strong> - task-specific expertise that loads on demand</li>
+  <li><strong>Hooks</strong> - automated operations triggered by events</li>
+  <li><strong>Subagents</strong> - isolated execution contexts for delegated work</li>
+  <li><strong>MCP servers</strong> - external tools and integrations</li>
+</ul>
+`,
+    },
   ],
   interactiveType: "custom",
 };
